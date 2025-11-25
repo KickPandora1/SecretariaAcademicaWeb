@@ -1,0 +1,141 @@
+/* ==================== ESTILOS GENERALES ==================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    background-color: #f8f9fa;
+    
+    /* CORRECCIÓN DE LAYOUT (Sticky Footer) */
+    /* Esto obliga al footer a irse al final sin chocar */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Agrega esto para asegurar que el contenido empuje el footer */
+#footer-container {
+    margin-top: auto; /* La magia: empuja el footer al fondo */
+    width: 100%;      /* Asegura que cubra todo el ancho */
+    z-index: 100;     /* Asegura que esté por encima de elementos flotantes */
+    position: relative;
+}
+
+/* ==================== TARJETAS (CARD-BLADE) ==================== */
+.card-blade {
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    background-color: #fff;
+}
+
+.card-blade:hover {
+    transform: scale(1.05);
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.15)!important;
+    z-index: 10;
+}
+
+/* ==================== MODO OSCURO (ACCESIBILIDAD) ==================== */
+[data-bs-theme="dark"] body {
+    background-color: #212529 !important;
+    color: #f8f9fa;
+}
+
+[data-bs-theme="dark"] .card-blade {
+    background-color: #343a40;
+    color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] .text-muted {
+    color: #adb5bd !important;
+}
+
+[data-bs-theme="dark"] .card {
+    background-color: #343a40; /* Para tarjetas que no son blade */
+    color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] .bg-light {
+    background-color: #2b3035 !important; /* Ajuste para fondos claros en modo oscuro */
+}
+
+/* ==================== ANIMACIONES Y AJUSTES ==================== */
+.fade-in { 
+    animation: fadeIn 0.5s ease-in; 
+}
+
+@keyframes fadeIn { 
+    from { opacity: 0; transform: translateY(10px); } 
+    to { opacity: 1; transform: translateY(0); } 
+}
+
+/* Ajuste para imágenes del carrusel para que no salten */
+.carousel-item img {
+    object-fit: cover;
+    height: 400px; 
+}
+
+
+.navbar-custom {
+    background-color: rgb(9, 181, 226);
+    color: rgb(18, 46, 72);
+}
+.navbar-custom .nav-link, 
+.navbar-custom .navbar-brand {
+    color: rgb(18, 46, 72);
+}
+
+/* Cuando está en Modo Oscuro */
+[data-bs-theme="dark"] .navbar-custom {
+    background-color: rgb(18, 46, 72) !important; /* Fondo oscuro */
+    border-bottom: 1px solid #444;
+}
+
+[data-bs-theme="dark"] .navbar-custom .nav-link,
+[data-bs-theme="dark"] .navbar-custom .navbar-brand,
+[data-bs-theme="dark"] .navbar-toggler-icon {
+    color: #f8f9fa !important; /* Texto blanco */
+    filter: invert(1); /* Truco para que el icono de hamburguesa se vuelva blanco */
+}
+
+/* 2. TRUCO PARA FACEBOOK (Filtro de Inversión) 
+   Explicación técnica: Como no podemos entrar al iframe de FB con CSS,
+   usamos un filtro para invertir los colores de blanco a negro visualmente.
+*/
+[data-bs-theme="dark"] .fb-page, 
+[data-bs-theme="dark"] .fb-page iframe {
+    /* Invierte los colores al 93% y rota el tono para que las fotos no se vean tan raras */
+    filter: invert(0.93) hue-rotate(180deg);
+}
+
+/* Aseguramos que el contenedor de la tarjeta también sea oscuro */
+[data-bs-theme="dark"] .card {
+    background-color: #343a40;
+    color: white;
+}
+
+.fb-container {
+    background-color: #f0f2f5; /* Color original de Facebook */
+    overflow: hidden; /* Para que no se salga nada */
+    border-radius: 0 0 15px 15px;
+}
+
+[data-bs-theme="dark"] .fb-container {
+    /* Invierte los colores (Blanco -> Negro) */
+    /* Rota el tono 180 grados para que el Azul de Facebook no se vuelva Naranja */
+    filter: invert(1) hue-rotate(180deg);
+}
+
+[data-bs-theme="dark"] .fb-container img {
+    filter: invert(1) hue-rotate(180deg);
+}
+
+
+[data-bs-theme="dark"] #theme-toggle {
+    color: #fff !important;
+    border-color: #fff !important;
+}
+
+/* Efecto Hover en modo oscuro (Fondo blanco, texto negro) */
+[data-bs-theme="dark"] #theme-toggle:hover {
+    background-color: #fff !important;
+    color: #000 !important;
+}
