@@ -1,60 +1,72 @@
+/* =========================================
+   1. ESTILOS BASE Y TIPOGRAFÍA
+   ========================================= */
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-
+  /* Transición suave para el cambio de tema (Principio: Usabilidad) */
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
+/* =========================================
+   2. COMPONENTE: CARD-BLADE (Tu diseño personalizado)
+   ========================================= */
 .card-blade {
   border: none;
   border-radius: 15px;
+  /* Transición para hover y cambio de tema (Usabilidad) */
   transition: all 0.3s ease; 
-
+  background-color: #fff; /* Fondo base en modo claro */
 }
 
+/* Efecto Hover: Feedback visual para el usuario  */
 .card-blade:hover {
   transform: scale(1.05); /* Se hace un 5% más grande */
-  
-  box-shadow: 0 .5rem 1rem rgba(255, 255, 255, 0.10)!important; 
+  box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.15)!important; 
+  z-index: 10;
 }
 
+/* =========================================
+   3. MODO OSCURO (Principio: Accesibilidad [cite: 66])
+   ========================================= */
+/* Cuando el atributo data-bs-theme="dark" está activo (vía JS) */
+[data-bs-theme="dark"] body {
+    background-color: #212529 !important; /* Fondo oscuro global */
+    color: #f8f9fa;
+}
+
+[data-bs-theme="dark"] .card-blade {
+    background-color: #343a40; /* Fondo gris oscuro para tarjetas */
+    color: #e0e0e0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3); /* Sombra más sutil en oscuro */
+}
+
+[data-bs-theme="dark"] .card-blade:hover {
+    background-color: #495057; /* Un poco más claro al pasar el mouse */
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.5)!important;
+}
+
+[data-bs-theme="dark"] .text-muted {
+    color: #adb5bd !important; /* Ajuste de contraste para textos secundarios */
+}
+
+/* =========================================
+   4. FONDOS Y SECCIONES (Tus estilos originales)
+   ========================================= */
 .full-section {
-
   height: 100vh; 
-
   display: flex;
   justify-content: center;
   align-items: center;
-
   scroll-snap-align: start; 
-
-
   background-attachment: fixed;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
 }
 
+/* Fondos con gradientes para mejorar legibilidad del texto sobre imagen [cite: 65] */
 .bg-section-1 {
-
   background-color: #343a40; 
-
-  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../images/bg-tramites.jpg');
-}
-
-.bg-section-2 {
-  background-color: #007bff;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../images/bg-horarios.jpg');
-}
-
-.bg-section-3 {
-  background-color: #198754;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../images/bg-servicios.jpg');
-}
-
-
-.bg-section-1 {
-
-  background-color: #343a40; 
-
   background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../images/bg-tramites.jpg');
 }
 
@@ -80,4 +92,14 @@ body {
 }
 .bg-guia-2 {
   background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../images/bg-guia-2.jpg');
+}
+
+/* Animación de entrada para el buscador (Usabilidad) */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
 }
