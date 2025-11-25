@@ -1,68 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>FCC Estudiantes</title>
+    <title>FCC Guías</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <link href="assets/css/style.css" rel="stylesheet">
-
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-
 </head>
 
+<body class="bg-dark">
+
     <div id="navbar-container"></div>
-<div class="container my-5">
-  <div id="breadcrumb-container"></div>
-  <div class="row text-center">
-    <div class="col-lg-8 mx-auto">
-      <h1 class="display-4 mb-4">Guías</h1>
-      <p class="lead mb-5">Guías para diferentes plataformas de la BUAP.</p>
-    </div>
-  </div>
-<div class="page-container">
 
-  <section id="plataformas" class="full-section bg-guia-1">
-    <div class="container text-center text-white">
-      <h1 class="display-3">Plataformas de Aprendizaje</h1>
-      <p class="lead">Manuales y acceso a las plataformas educativas.</p>
-      <hr class="my-4" style="border-color: #fff; width: 50%; margin-left: auto; margin-right: auto;">
-      <a class="btn btn-primary btn-lg m-2" href="https://www.cs.buap.mx/~secreacademica/Manual%20de%20Usuario-Acceso%20a%20la%20Plataforma%20Institucional%20Moodle%20Virtual%20Horizon.pdf" role="button">Manual de Moodle (Virtual Horizon)</a>
-      <a class="btn btn-outline-light btn-lg m-2" href="https://moodle.org/?lang=es" role="button">Acceso a Moodle</a>
-    </div>
-  </section>
+    <div class="container my-5">
+        <div id="breadcrumb-container"></div>
+        <div class="row text-center">
+            <div class="col-lg-8 mx-auto text-white">
+                <h1 class="display-4 mb-4">Guías</h1>
+                <p class="lead mb-5">Guías para diferentes plataformas de la BUAP.</p>
+            </div>
+        </div>
+    </div> <section class="hero-section bg-guias-biblio">
+        <div class="hero-overlay fade-in">
+            <h1 class="display-3 fw-bold">Biblioteca Digital</h1>
+            <p class="lead mb-4">Accede a miles de libros, revistas y tesis desde casa con tu cuenta BUAP.</p>
+            
+            <a href="https://repositorioinstitucional.buap.mx" target="_blank" class="btn btn-blade btn-blade-light">
+                Acceso Remoto
+            </a>
+        </div>
+    </section>
 
-  <section id="comunicacion" class="full-section bg-guia-2">
-    <div class="container text-center text-white">
-      <h1 class="display-3">Comunicación</h1>
-      <p class="lead">Guías para las herramientas de colaboración y correo.</p>
-      <hr class="my-4" style="border-color: #fff; width: 50%; margin-left: auto; margin-right: auto;">
-      <a class="btn btn-primary btn-lg m-2" href="https://www.cs.buap.mx/~secreacademica/ClasesOnline/Guía%20Teams%20(1).pdf" role="button">Guía de Microsoft Teams</a>
-      <a class="btn btn-outline-light btn-lg m-2" href="https://www.cs.buap.mx/~secreacademica/ClasesOnline/guia_recuperacion_correo_buap.pdf" role="button">Guía de Correo Institucional</a>
-    </div>
-  </section>
+    <section class="hero-section bg-guias-plat">
+        <div class="hero-overlay fade-in">
+            <h1 class="display-3 fw-bold">Herramientas Digitales</h1>
+            <p class="lead mb-4">Acceso a Moodle, guías de Teams y recuperación de Correo Institucional.</p>
+            
+            <div class="d-grid gap-3 d-sm-flex justify-content-sm-center mb-3">
+                <a href="https://www.cs.buap.mx/~secreacademica/Manual%20de%20Usuario-Acceso%20a%20la%20Plataforma%20Institucional%20Moodle%20Virtual%20Horizon.pdf" target="_blank" class="btn btn-blade btn-blade-primary">
+                    <i class="bi bi-file-earmark-pdf"></i> Manual Moodle
+                </a>
+                <a href="https://moodle.org/?lang=es" target="_blank" class="btn btn-blade btn-blade-light">
+                    <i class="bi bi-box-arrow-up-right"></i> Ir a Moodle
+                </a>
+            </div>
 
-  <section id="recursos" class="full-section bg-guia-3">
-    <div class="container text-center text-white">
-      <h1 class="display-3">Recursos Digitales</h1>
-      <p class="lead">Acceso a bibliotecas y el repositorio institucional.</p>
-      <hr class="my-4" style="border-color: #fff; width: 50%; margin-left: auto; margin-right: auto;">
-      <a class="btn btn-primary btn-lg m-2" href="https://repositorioinstitucional.buap.mx" role="button">Bibliotecas Digitales BUAP</a>
-    </div>
-  </section>
-</div>
-</div>
+            <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
+                <a href="https://www.cs.buap.mx/~secreacademica/ClasesOnline/Guía%20Teams%20(1).pdf" target="_blank" class="btn btn-blade btn-blade-info">
+                    <i class="bi bi-microsoft-teams"></i> Guía Teams
+                </a>
+                <a href="https://www.cs.buap.mx/~secreacademica/ClasesOnline/guia_recuperacion_correo_buap.pdf" target="_blank" class="btn btn-blade btn-blade-warning">
+                    <i class="bi bi-envelope-at"></i> Guía Correo
+                </a>
+            </div>
 
+            <div class="mt-5 animate-bounce"><i class="bi bi-chevron-down fs-3 text-white"></i></div>
+        </div>
+    </section>
 
-<div id="footer-container"></div>
-<script src="assets/js/main.js"></script>
-<script>
-    document.addEventListener('DOMContentLoaded', () => {
-        // Esto generará: Inicio > Guias
-        initPage('Guías'); 
-    });
-</script>
+    <div id="footer-container"></div>
+    
+    <script src="assets/js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initPage('Guías'); 
+        });
+    </script>
 </body>
 </html>

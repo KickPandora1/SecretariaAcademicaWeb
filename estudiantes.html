@@ -1,69 +1,85 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>FCC Estudiantes</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <link href="assets/css/style.css" rel="stylesheet">
-
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-
 </head>
 
+<body class="bg-dark">
+
     <div id="navbar-container"></div>
-<div class="container my-5">
-  <div id="breadcrumb-container"></div>
-  <div class="row text-center">
-    <div class="col-lg-8 mx-auto">
-      <h1 class="display-4 mb-4">Estudiantes</h1>
-      <p class="lead mb-5">Como estudiante, ingresa a información importante.</p>
-    </div>
-  </div>
 
-<div class="page-container">
-
-    <section id="tramites" class="full-section bg-section-1">
-    <div class="container text-center text-white">
-        <h1 class="display-3">Trámites Académicos</h1>
-        <p class="lead">Aquí encontrarás todo lo relacionado con tu inscripción y materias.</p>
-        <hr class="my-4" style="border-color: #fff; width: 50%; margin-left: auto; margin-right: auto;">
-        <a class="btn btn-primary btn-lg m-2" href="https://www.cs.buap.mx/~secreacademica/Servicios-Escolares.html" role="button">Reinscripción en Línea</a>
-        <a class="btn btn-outline-light btn-lg m-2" href="https://www.cs.buap.mx/~secreacademica/optativas.html" role="button">Optativas DESIT</a>
-    </div>
-    </section>
-
-    <section id="horarios" class="full-section bg-section-2">
-        <div class="container text-center text-white">
-        <h1 class="display-3">Horarios</h1>
-        <p class="lead">Consulta los horarios de apoyo académico disponibles.</p>
-        <hr class="my-4" style="border-color: #fff; width: 50%; margin-left: auto; margin-right: auto;">
-        <a class="btn btn-primary btn-lg m-2" href="https://www.cs.buap.mx/~secreacademica/hora_asesorias.html" role="button">Horarios de Asesorías</a>
-        <a class="btn btn-outline-light btn-lg m-2" href="https://www.cs.buap.mx/~secreacademica/hora_tutorias.html" role="button">Horarios de Tutorías</a>
+    <div class="container my-5">
+        <div id="breadcrumb-container"></div>
+        <div class="row text-center">
+            <div class="col-lg-8 mx-auto text-white"> <h1 class="display-4 mb-4">Estudiantes</h1>
+                <p class="lead mb-5">Como estudiante, ingresa a información importante.</p>
+            </div>
+        </div>
+    </div> <section class="hero-section bg-tramites">
+        <div class="hero-overlay fade-in">
+            <h1 class="display-3 fw-bold">Trámites Académicos</h1>
+            <p class="lead mb-4">Todo lo relacionado con tu inscripción, reinscripción y carga de materias en un solo lugar.</p>
+            
+            <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
+                <a href="http://webserver1.siiaa.siu.buap.mx/autoservicios/twbkwbis.P_GenMenu?name=homepage" target="_blank" class="btn btn-blade btn-blade-primary">
+                    <i class="bi bi-laptop"></i> Reinscripción en Línea
+                </a>
+                
+                <a href="https://www.cs.buap.mx/~secreacademica/Servicios-Escolares.html" target="_blank" class="btn btn-blade btn-blade-light">
+                    <i class="bi bi-list-check"></i> Ver Requisitos
+                </a>
+            </div>
+            
+            <div class="mt-5 animate-bounce">
+                <small>Desliza para ver más</small><br>
+                <i class="bi bi-chevron-down fs-3"></i>
+            </div>
         </div>
     </section>
 
-    <section id="servicios" class="full-section bg-section-3">
-        <div class="container text-center text-white">
-        <h1 class="display-3">Servicios y Apoyos</h1>
-        <p class="lead">Gestiones administrativas y beneficios adicionales.</p>
-        <hr class="my-4" style="border-color: #fff; width: 50%; margin-left: auto; margin-right: auto;">
-        <a class="btn btn-primary btn-lg m-2" href="https://escolar.buap.mx/?q=content/servicios-imss" role="button">Afiliación al IMSS</a>
-        <a class="btn btn-outline-light btn-lg m-2" href="https://www.cs.buap.mx/~secreacademica/LenguaExtranjera.html" role="button">Información "Leguna Extranjera"</a>
+    <section class="hero-section bg-horarios">
+        <div class="hero-overlay fade-in">
+            <h1 class="display-3 fw-bold">Horarios y Asesorías</h1>
+            <p class="lead mb-4">Consulta los horarios de clase disponibles y agenda asesorías con tus profesores.</p>
+            
+            <a href="http://webserver1.siiaa.siu.buap.mx/autoservicios/twbkwbis.P_GenMenu?name=homepage" target="_blank" class="btn btn-blade btn-blade-info">
+                <i class="bi bi-calendar-check"></i> Ver Horarios Disponibles
+            </a>
         </div>
     </section>
-</div>
-</div>
 
-<div id="footer-container"></div>
-<script src="assets/js/main.js"></script>
-<script>
-    document.addEventListener('DOMContentLoaded', () => {
-        // Esto generará: Inicio > Estudiantes
-        initPage('Estudiantes'); 
-    });
-</script>
+    <section class="hero-section bg-servicios">
+        <div class="hero-overlay fade-in">
+            <h1 class="display-3 fw-bold">Servicios y Apoyos</h1>
+            <p class="lead mb-4">Gestiones administrativas, becas y afiliación al IMSS.</p>
+            
+            <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
+                <a href="https://escolar.buap.mx/?q=content/servicios-escolares-01-imss" target="_blank" class="btn btn-blade btn-blade-danger">
+                    <i class="bi bi-hospital"></i> Afiliación IMSS
+                </a>
+                
+                <a href="https://becas.buap.mx/" target="_blank" class="btn btn-blade btn-blade-light">
+                    <i class="bi bi-piggy-bank"></i> Becas Institucionales
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer-container"></div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initPage('Estudiantes'); 
+        });
+    </script>
 </body>
 </html>

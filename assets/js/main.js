@@ -40,7 +40,9 @@ function renderNavbar() {
                     <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
                     <li class="nav-item"><a class="nav-link" href="estudiantes.html">Estudiantes</a></li>
                     <li class="nav-item"><a class="nav-link" href="docentes.html">Docentes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="directorio.html">Directorio</a></li>
                     <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="guias.html">Guías</a></li>
                 </ul>
             </div>
         </div>

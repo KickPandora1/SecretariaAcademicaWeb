@@ -1,70 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>FCC Estudiantes</title>
-
+    <title>FCC - Directorio</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <link href="assets/css/style.css" rel="stylesheet">
-
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-
 </head>
+<body class="bg-dark">
+    <div id="navbar-container"></div>
+    <div class="container my-5"></div>
+        <div id="breadcrumb-container"></div>
+            <div class="row text-center">
+                <div class="col-lg-8 mx-auto text-white"> <h1 class="display-4 mb-4">Directorio</h1>
+                    <p class="lead mb-5">Localiza los contactos de personal en la facultad.</p>
+                </div>
+            </div>
+    <section class="hero-section bg-directorio-main">
+        <div class="hero-overlay fade-in">
+            <h1 class="display-3 fw-bold">Directorio Oficial</h1>
+            <p class="lead mb-4">Encuentra las extensiones y correos de todas las secretarías y coordinaciones.</p>
+            
+            <div class="d-grid gap-3 d-sm-flex justify-content-sm-center flex-wrap">
+                
+                <a href="https://www.cs.buap.mx/Directorio.php" target="_blank" class="btn btn-blade btn-blade-light">
+                    <i class="bi bi-search"></i> Buscar Persona
+                </a>
 
-<div id="navbar-container"></div>
-    <div class="container my-5">
-  <div id="breadcrumb-container"></div>
-  <div class="row text-center">
-    <div class="col-lg-8 mx-auto">
-      <h1 class="display-4 mb-4">Directorio</h1>
-      <p class="lead mb-5">Contacta a los profesores para situaciones importantes.</p>
-    </div>
-  </div>
-<div class="container my-5">
-<div class="row">
-    <div class="col-md-10 col-lg-8 mx-auto">
+                <a href="https://www.cs.buap.mx/Organigrama.php" target="_blank" class="btn btn-blade btn-blade-info">
+                    <i class="bi bi-diagram-3"></i> Ver Organigrama
+                </a>
+                
+            </div>
+        </div>
+    </section>
 
-    <h1 class="display-4 mb-4">Directorio de Docentes</h1>
-    <p class="lead mb-5">Docentes de la Facultad de Ciencias de la Computación.</p>
-
-    <h3 class="mt-5">Academia de Redes y Telecomunicaciones</h3>
-    <hr>
-    <ul class="list-unstyled">
-        <li class="mb-3">
-        <strong class="fs-5">Yeini X X</strong><br>
-        <span class="text-muted">Profesor Investigador</span><br>
-        <a href="mailto:correo.ejemplo@buap.mx">yeini@correo.buap.mx</a>
-        </li>
-        <li class="mb-3">
-        <strong class="fs-5">Zuriel X X</strong><br>
-        <span class="text-muted">Profesor Tiempo Completo</span><br>
-        <a href="mailto:otro.correo@buap.mx">zuriel@correo.buap.mx</a>
-        </li>
-    </ul>
-
-    <h3 class="mt-5">Academia de Ingeniería de Software</h3>
-    <hr>
-    <ul class="list-unstyled">
-        <li class="mb-3">
-        <strong class="fs-5">ARLEM ALEIDA CASTILLO AVILA</strong><br>
-        <span class="text-muted">Profesora Investigadora</span><br>
-        <a href="mailto:correo.dra@buap.mx">arlem.castillo@correo.buap.mx</a>
-        </li>
-    </ul>
-
-    </div>
-</div>
-</div>
-</div>
     <div id="footer-container"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="assets/js/main.js"></script>
-<script>
-    document.addEventListener('DOMContentLoaded', () => {
-        // Esto generará: Inicio > Directorio
-        initPage('Directorio'); 
-    });
-</script>
+    <script>document.addEventListener('DOMContentLoaded', () => { initPage('Directorio'); });</script>
 </body>
 </html>

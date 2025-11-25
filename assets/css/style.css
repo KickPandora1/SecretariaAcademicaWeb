@@ -139,3 +139,140 @@ body {
     background-color: #fff !important;
     color: #000 !important;
 }
+
+
+/* =======================================================
+   SECCIONES DE PANTALLA COMPLETA (ESTUDIANTES)
+   ======================================================= */
+
+/* Contenedor principal para el efecto de scroll magnético (Opcional) */
+.scroll-container {
+    height: 100vh;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory; /* Hace que el scroll se "pegue" a cada sección */
+}
+
+/* La sección individual que ocupa toda la pantalla */
+.hero-section {
+    height: 100vh; /* 100% del alto de la ventana */
+    width: 100%;
+    display: flex;
+    align-items: center; /* Centrar verticalmente */
+    justify-content: center; /* Centrar horizontalmente */
+    text-align: center;
+    color: white;
+    position: relative;
+    
+    /* Configuración de fondo */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Efecto Parallax (la imagen se queda quieta) */
+    
+    scroll-snap-align: start; /* Para el scroll magnético */
+}
+
+/* Capa oscura sobre la imagen para que el texto resalte */
+.hero-overlay {
+    background-color: rgba(0, 0, 0, 0.6); /* Negro al 60% de opacidad */
+    padding: 3rem;
+    border-radius: 15px;
+    backdrop-filter: blur(5px); /* Efecto vidrio borroso moderno */
+    border: 1px solid rgba(255,255,255,0.2);
+    max-width: 800px;
+    margin: 0 20px;
+}
+
+/* IMÁGENES DE FONDO ESPECÍFICAS 
+   (Asegúrate de tener imágenes o cambiar las URL por unas tuyas) 
+*/
+
+/* 1. Trámites */
+.bg-tramites {
+    /* Gradiente negro + Imagen */
+    background-image: url('../images/bg-tramites.jpg'); 
+    /* Si no tienes imagen, usa un color de respaldo: background-color: #0d6efd; */
+}
+
+/* 2. Horarios */
+.bg-horarios {
+    background-image: url('../images/bg-horarios.jpg');
+    /* background-color: #6610f2; */
+}
+
+/* 3. Servicios */
+.bg-servicios {
+    background-image: url('../images/bg-servicios.jpeg');
+    /* background-color: #198754; */
+}
+
+/* =======================================================
+   BOTONES ESTILO BLADE (Para que coincidan con tus tarjetas)
+   ======================================================= */
+
+.btn-blade {
+    border: none;
+    border-radius: 12px; /* Bordes redondeados como las tarjetas */
+    padding: 15px 30px;  /* Más grandes y cómodos */
+    font-weight: 600;    /* Letra más gordita */
+    transition: all 0.3s ease; /* La animación suave */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* El efecto al pasar el mouse (Lo que te gusta) */
+.btn-blade:hover {
+    transform: scale(1.05); /* Crecen un 5% */
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2); /* Sombra más fuerte */
+    z-index: 5;
+}
+
+/* Colores personalizados para que resalten sobre el fondo oscuro */
+.btn-blade-primary { background-color: rgb(9, 181, 226); color: white; }
+.btn-blade-info { background-color: rgb(9, 181, 226); color: #000; }
+.btn-blade-danger { background-color: rgb(9, 181, 226); color: white; }
+.btn-blade-light { background-color: #f8f9fa; color: #000; }
+
+/* =======================================================
+   FONDOS PARA LAS NUEVAS PÁGINAS
+   ======================================================= */
+
+/* --- DOCENTES --- */
+.bg-docentes-recursos {
+    background-image: url('../images/bg-docentes-1.jpg'); /* Imagen de oficina/papeles */
+    /*background-color: #2c3e50;*/
+}
+.bg-docentes-gestion {
+    background-image: url('../images/bg-docentes-2.png'); /* Imagen de proyector/aula */
+    /*background-color: #e67e22;*/
+}
+
+
+/* --- GUÍAS --- */
+.bg-guias-plat {
+    background-image: url('../images/bg-guias-1.jpg'); /* Imagen de laptop/moodle */
+    background-color: #2980b9;
+}
+.bg-guias-biblio {
+    background-image: url('../images/bg-guias-2.jpg'); /* Imagen de libros */
+    background-color: #16a085;
+}
+
+/* --- CONTACTO --- */
+.bg-contacto-soporte {
+    background-image: url('../images/bg-tech.jpg'); /* Imagen de servidores/cables */
+    background-color: #34495e;
+}
+.bg-contacto-titu {
+    background-image: url('../images/bg-grad.webp'); /* Imagen de birrete/diploma */
+    background-color: #8e44ad;
+}
+.bg-contacto-social {
+    background-image: url('../images/bg-comunidad.jpeg'); /* Imagen de gente */
+    background-color: #d35400;
+}
+
+/* --- DIRECTORIO --- */
+.bg-directorio-main {
+    background-image: url('../images/bg-direct.jpg'); /* Imagen del edificio FCC */
+    background-color: #7f8c8d;
+}

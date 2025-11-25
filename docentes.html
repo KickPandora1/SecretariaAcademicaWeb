@@ -1,69 +1,65 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>FCC Estudiantes</title>
+    <title>FCC Docentes</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <link href="assets/css/style.css" rel="stylesheet">
-
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-
 </head>
 
+<body class="bg-dark">
+
     <div id="navbar-container"></div>
-<div class="container my-5">
-  <div id="breadcrumb-container"></div>
-  <div class="row text-center">
-    <div class="col-lg-8 mx-auto">
-      <h1 class="display-4 mb-4">Docentes</h1>
-      <p class="lead mb-5">Como docente, ingresa a información importante.</p>
-    </div>
-  </div>
 
-<div class="page-container">
+    <div class="container my-5">
+        <div id="breadcrumb-container"></div>
+        <div class="row text-center">
+            <div class="col-lg-8 mx-auto text-white">
+                <h1 class="display-4 mb-4">Docentes</h1>
+                <p class="lead mb-5">Como docente, ingresa a información importante.</p>
+            </div>
+        </div>
+    </div> <section class="hero-section bg-docentes-gestion">
+        <div class="hero-overlay fade-in">
+            <h1 class="display-3 fw-bold">Gestión Académica</h1>
+            <p class="lead mb-4">Acceso rápido a actas de calificación, listas de asistencia y formatos administrativos.</p>
+            
+            <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
+                <a href="https://www.cs.buap.mx/ActasCua.php" target="_blank" class="btn btn-blade btn-blade-primary">
+                    <i class="bi bi-file-earmark-spreadsheet"></i> Subir Actas (CUA)
+                </a>
+                
+                <a href="http://webserver1.siiaa.siu.buap.mx/autoservicios/twbkwbis.P_GenMenu?name=homepage" target="_blank" class="btn btn-blade btn-blade-light">
+                    <i class="bi bi-file-text"></i> Ir a Autoservicios
+                </a>
+            </div>
+            
+            <div class="mt-5 animate-bounce"><i class="bi bi-chevron-down fs-3 text-white"></i></div>
+        </div>
+    </section>
 
-<section id="recursos" class="full-section bg-doc-1">
-<div class="container text-center text-white">
-    <h1 class="display-3">Recursos Académicos</h1>
-    <p class="lead">Sistemas de gestión, calendarios y apoyo a la docencia.</p>
-    <hr class="my-4" style="border-color: #fff; width: 50%; margin-left: auto; margin-right: auto;">
-    <a class="btn btn-primary btn-lg m-2" href="https://www.cs.buap.mx/~secreacademica/profesores.html" role="button">Gestión Docente</a>
-    <a class="btn btn-outline-light btn-lg m-2" href="https://buap.mx/calendario-escolar" role="button">Calendario Escolar</a>
-</div>
-</section>
+    <section class="hero-section bg-docentes-recursos">
+        <div class="hero-overlay fade-in">
+            <h1 class="display-3 fw-bold">Recursos Didácticos</h1>
+            <p class="lead mb-4">Solicitud de cañones, laboratorios y material de apoyo para tus clases.</p>
+            
+            <a href="contacto.html" class="btn btn-blade btn-blade-info">
+                <i class="bi bi-calendar-plus"></i> Contactar para Reservar
+            </a>
+        </div>
+    </section>
 
-<section id="formatos" class="full-section bg-doc-2">
-<div class="container text-center text-white">
-    <h1 class="display-3">Formatos y Trámites</h1>
-    <p class="lead">Repositorio de formatos y guías para trámites administrativos.</p>
-    <hr class="my-4" style="border-color: #fff; width: 50%; margin-left: auto; margin-right: auto;">
-    <a class="btn btn-primary btn-lg m-2" href="https://www.cs.buap.mx/~secreacademica/profesores.html" role="button">Repositorio de Formatos</a>
-    <a class="btn btn-outline-light btn-lg m-2" href="https://www.cs.buap.mx/ServiciosProfesores.php" role="button">Guías de Trámites</a>
-</div>
-</section>
-
-<section id="soporte" class="full-section bg-doc-3">
-<div class="container text-center text-white">
-    <h1 class="display-3">Soporte Docente</h1>
-    <p class="lead">Manuales de plataformas y contacto de soporte académico.</p>
-    <hr class="my-4" style="border-color: #fff; width: 50%; margin-left: auto; margin-right: auto;">
-    <a class="btn btn-primary btn-lg m-2" href="guias.html" role="button">Manuales de Plataformas</a>
-    <a class="btn btn-outline-light btn-lg m-2" href="contacto.html" role="button">Soporte Académico</a>
-</div>
-</section>
-
-</div>
-</div>
-<div id="footer-container"></div>
-<script src="assets/js/main.js"></script>
-<script>
-    document.addEventListener('DOMContentLoaded', () => {
-        // Esto generará: Inicio > Docentes
-        initPage('Docentes'); 
-    });
-</script>
+    <div id="footer-container"></div>
+    
+    <script src="assets/js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initPage('Docentes'); 
+        });
+    </script>
 </body>
 </html>
