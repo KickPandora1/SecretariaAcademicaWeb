@@ -1,7 +1,7 @@
 console.log("Iniciando sistema modular v3.0...");
 
 /* =============================================================
-   1. DATOS (Simulación de Base de Datos - ESCALABILIDAD)
+    1. DATOS (Simulación de Base de Datos - ESCALABILIDAD)
    ============================================================= */
 const dataServices = [
     { title: "Estudiantes", desc: "Trámites, horarios, guías y servicios académicos.", link: "estudiantes.html" },
@@ -16,7 +16,7 @@ const dataNews = [
 ];
 
 /* =============================================================
-   2. COMPONENTES DE INTERFAZ (UI)
+    2. COMPONENTES DE INTERFAZ (UI)
    ============================================================= */
 
 // Renderiza el Menú de Navegación (Unificado)
@@ -49,16 +49,10 @@ function renderNavbar() {
     </nav>`;
 }
 
-// Renderiza el Footer
 
 function renderFooter() {
     const footerContainer = document.getElementById('footer-container');
     if(!footerContainer) return;
-
-    // CAMBIOS:
-    // 1. Quitamos 'border-top border-secondary' que se veía mal.
-    // 2. Agregamos 'shadow-lg' para que se vea por encima del contenido (efecto capa).
-    // 3. Eliminamos el margen superior excesivo dentro del HTML, ya lo maneja el CSS.
     
     footerContainer.innerHTML = `
     <footer class="bg-dark text-white pt-5 pb-2 shadow-lg" style="border-radius: 20px 20px 0 0;"> 
@@ -89,7 +83,6 @@ function renderFooter() {
 // Renderiza las Migas de Pan (Tree) - USABILIDAD
 function renderBreadcrumb(currentPageName) {
     const container = document.getElementById('breadcrumb-container');
-    // Solo renderiza si existe el contenedor Y le pasamos un nombre
     if(container && currentPageName) {
         container.innerHTML = `
         <nav aria-label="breadcrumb" class="my-4 fade-in">
@@ -102,12 +95,12 @@ function renderBreadcrumb(currentPageName) {
 }
 
 /* =============================================================
-   3. RENDERIZADO DE CONTENIDO (Inicio)
+    3. RENDERIZADO DE CONTENIDO (Inicio)
    ============================================================= */
 
 function renderServices(filter = "") {
     const grid = document.getElementById('services-grid');
-    if(!grid) return; // Protección: Si no estamos en Inicio, sale de la función
+    if(!grid) return;
 
     grid.innerHTML = ""; 
     
@@ -161,34 +154,29 @@ function renderNews() {
 }
 
 /* =============================================================
-   4. INICIALIZADOR MAESTRO
+        4. INICIALIZADOR MAESTRO
    ============================================================= */
 
-// Esta función configura TODO. Se llama desde el HTML.
 function initPage(pageName = "") {
     renderNavbar();
     renderFooter();
     
-    // Si estamos en una sub-página, renderizamos el Tree
     if(pageName !== "") {
         renderBreadcrumb(pageName);
     }
 
-    // Intentamos renderizar servicios y noticias (solo funcionará si existen los divs)
     renderServices();
     renderNews();
 
-    // Inicializar tema guardado
     const savedTheme = localStorage.getItem('theme') || 'light';
     document.documentElement.setAttribute('data-bs-theme', savedTheme);
 }
 
 /* =============================================================
-   5. LISTENERS (Buscador y Tema)
+    5. LISTENERS (Buscador y Tema)
    ============================================================= */
 document.addEventListener('DOMContentLoaded', () => {
     
-    // Configuración del Buscador
     const searchInput = document.getElementById('search-input');
     if(searchInput) {
         searchInput.addEventListener('input', (e) => {
@@ -196,7 +184,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Configuración del Botón Modo Oscuro
     const btnTheme = document.getElementById('theme-toggle');
     if(btnTheme) {
         btnTheme.addEventListener('click', () => {
@@ -205,9 +192,8 @@ document.addEventListener('DOMContentLoaded', () => {
             const next = current === 'dark' ? 'light' : 'dark';
             
             html.setAttribute('data-bs-theme', next);
-            localStorage.setItem('theme', next); // Guardar preferencia
+            localStorage.setItem('theme', next);
             
-            // Actualizar estilo del panel si existe
             const panel = document.getElementById('controls-panel');
             if(panel) {
                 if(next === 'dark') {

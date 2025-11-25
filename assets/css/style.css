@@ -85,47 +85,26 @@ body {
 
 /* Cuando está en Modo Oscuro */
 [data-bs-theme="dark"] .navbar-custom {
-    background-color: rgb(18, 46, 72) !important; /* Fondo oscuro */
+    background-color: rgb(18, 46, 72) !important; /* Fondo */
     border-bottom: 1px solid #444;
 }
 
 [data-bs-theme="dark"] .navbar-custom .nav-link,
 [data-bs-theme="dark"] .navbar-custom .navbar-brand,
 [data-bs-theme="dark"] .navbar-toggler-icon {
-    color: #f8f9fa !important; /* Texto blanco */
-    filter: invert(1); /* Truco para que el icono de hamburguesa se vuelva blanco */
+    color: #f8f9fa !important;
+    filter: invert(1);
 }
 
-/* 2. TRUCO PARA FACEBOOK (Filtro de Inversión) 
-   Explicación técnica: Como no podemos entrar al iframe de FB con CSS,
-   usamos un filtro para invertir los colores de blanco a negro visualmente.
-*/
-[data-bs-theme="dark"] .fb-page, 
-[data-bs-theme="dark"] .fb-page iframe {
-    /* Invierte los colores al 93% y rota el tono para que las fotos no se vean tan raras */
-    filter: invert(0.93) hue-rotate(180deg);
-}
-
-/* Aseguramos que el contenedor de la tarjeta también sea oscuro */
 [data-bs-theme="dark"] .card {
     background-color: #343a40;
     color: white;
 }
 
 .fb-container {
-    background-color: #f0f2f5; /* Color original de Facebook */
-    overflow: hidden; /* Para que no se salga nada */
+    background-color: #f0f2f5; 
+    overflow: hidden; 
     border-radius: 0 0 15px 15px;
-}
-
-[data-bs-theme="dark"] .fb-container {
-    /* Invierte los colores (Blanco -> Negro) */
-    /* Rota el tono 180 grados para que el Azul de Facebook no se vuelva Naranja */
-    filter: invert(1) hue-rotate(180deg);
-}
-
-[data-bs-theme="dark"] .fb-container img {
-    filter: invert(1) hue-rotate(180deg);
 }
 
 
@@ -134,7 +113,6 @@ body {
     border-color: #fff !important;
 }
 
-/* Efecto Hover en modo oscuro (Fondo blanco, texto negro) */
 [data-bs-theme="dark"] #theme-toggle:hover {
     background-color: #fff !important;
     color: #000 !important;
@@ -142,23 +120,21 @@ body {
 
 
 /* =======================================================
-   SECCIONES DE PANTALLA COMPLETA (ESTUDIANTES)
+        SECCIONES DE PANTALLA COMPLETA (ESTUDIANTES)
    ======================================================= */
 
-/* Contenedor principal para el efecto de scroll magnético (Opcional) */
 .scroll-container {
     height: 100vh;
     overflow-y: scroll;
-    scroll-snap-type: y mandatory; /* Hace que el scroll se "pegue" a cada sección */
+    scroll-snap-type: y mandatory;
 }
 
-/* La sección individual que ocupa toda la pantalla */
 .hero-section {
-    height: 100vh; /* 100% del alto de la ventana */
+    height: 100vh;
     width: 100%;
     display: flex;
-    align-items: center; /* Centrar verticalmente */
-    justify-content: center; /* Centrar horizontalmente */
+    align-items: center;
+    justify-content: center;
     text-align: center;
     color: white;
     position: relative;
@@ -167,112 +143,100 @@ body {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-attachment: fixed; /* Efecto Parallax (la imagen se queda quieta) */
+    background-attachment: fixed; 
     
-    scroll-snap-align: start; /* Para el scroll magnético */
+    scroll-snap-align: start;
 }
 
-/* Capa oscura sobre la imagen para que el texto resalte */
 .hero-overlay {
-    background-color: rgba(0, 0, 0, 0.6); /* Negro al 60% de opacidad */
+    background-color: rgba(0, 0, 0, 0.6); 
     padding: 3rem;
     border-radius: 15px;
-    backdrop-filter: blur(5px); /* Efecto vidrio borroso moderno */
+    backdrop-filter: blur(5px); 
     border: 1px solid rgba(255,255,255,0.2);
     max-width: 800px;
     margin: 0 20px;
 }
 
-/* IMÁGENES DE FONDO ESPECÍFICAS 
-   (Asegúrate de tener imágenes o cambiar las URL por unas tuyas) 
-*/
+/* IMÁGENES DE FONDO ESPECÍFICAS */
 
 /* 1. Trámites */
 .bg-tramites {
-    /* Gradiente negro + Imagen */
     background-image: url('../images/bg-tramites.jpg'); 
-    /* Si no tienes imagen, usa un color de respaldo: background-color: #0d6efd; */
 }
 
 /* 2. Horarios */
 .bg-horarios {
     background-image: url('../images/bg-horarios.jpg');
-    /* background-color: #6610f2; */
+
 }
 
 /* 3. Servicios */
 .bg-servicios {
     background-image: url('../images/bg-servicios.jpeg');
-    /* background-color: #198754; */
 }
-
-/* =======================================================
-   BOTONES ESTILO BLADE (Para que coincidan con tus tarjetas)
-   ======================================================= */
 
 .btn-blade {
     border: none;
-    border-radius: 12px; /* Bordes redondeados como las tarjetas */
-    padding: 15px 30px;  /* Más grandes y cómodos */
-    font-weight: 600;    /* Letra más gordita */
-    transition: all 0.3s ease; /* La animación suave */
+    border-radius: 12px;
+    padding: 15px 30px;
+    font-weight: 600; 
+    transition: all 0.3s ease;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
 
-/* El efecto al pasar el mouse (Lo que te gusta) */
 .btn-blade:hover {
-    transform: scale(1.05); /* Crecen un 5% */
-    box-shadow: 0 8px 15px rgba(0,0,0,0.2); /* Sombra más fuerte */
+    transform: scale(1.05);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
     z-index: 5;
 }
 
-/* Colores personalizados para que resalten sobre el fondo oscuro */
 .btn-blade-primary { background-color: rgb(9, 181, 226); color: white; }
 .btn-blade-info { background-color: rgb(9, 181, 226); color: #000; }
 .btn-blade-danger { background-color: rgb(9, 181, 226); color: white; }
 .btn-blade-light { background-color: #f8f9fa; color: #000; }
 
 /* =======================================================
-   FONDOS PARA LAS NUEVAS PÁGINAS
+            FONDOS PARA LAS NUEVAS PÁGINAS
    ======================================================= */
 
 /* --- DOCENTES --- */
 .bg-docentes-recursos {
-    background-image: url('../images/bg-docentes-1.jpg'); /* Imagen de oficina/papeles */
+    background-image: url('../images/bg-docentes-1.jpg');
     /*background-color: #2c3e50;*/
 }
 .bg-docentes-gestion {
-    background-image: url('../images/bg-docentes-2.png'); /* Imagen de proyector/aula */
+    background-image: url('../images/bg-docentes-2.png'); 
     /*background-color: #e67e22;*/
 }
 
 
 /* --- GUÍAS --- */
 .bg-guias-plat {
-    background-image: url('../images/bg-guias-1.jpg'); /* Imagen de laptop/moodle */
+    background-image: url('../images/bg-guias-1.jpg');
     background-color: #2980b9;
 }
 .bg-guias-biblio {
-    background-image: url('../images/bg-guias-2.jpg'); /* Imagen de libros */
+    background-image: url('../images/bg-guias-2.jpg');
     background-color: #16a085;
 }
 
 /* --- CONTACTO --- */
 .bg-contacto-soporte {
-    background-image: url('../images/bg-tech.jpg'); /* Imagen de servidores/cables */
+    background-image: url('../images/bg-tech.jpg');
     background-color: #34495e;
 }
 .bg-contacto-titu {
-    background-image: url('../images/bg-grad.webp'); /* Imagen de birrete/diploma */
+    background-image: url('../images/bg-grad.webp');
     background-color: #8e44ad;
 }
 .bg-contacto-social {
-    background-image: url('../images/bg-comunidad.jpeg'); /* Imagen de gente */
+    background-image: url('../images/bg-comunidad.jpeg');
     background-color: #d35400;
 }
 
 /* --- DIRECTORIO --- */
 .bg-directorio-main {
-    background-image: url('../images/bg-direct.jpg'); /* Imagen del edificio FCC */
+    background-image: url('../images/bg-direct.jpg');
     background-color: #7f8c8d;
 }
